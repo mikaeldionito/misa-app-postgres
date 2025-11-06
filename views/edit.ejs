@@ -1,0 +1,17 @@
+<%- include('partials/header', { title: 'Edit Lagu' }) %>
+
+<h3>Edit Lagu</h3>
+<form method="POST" action="/edit/<%= lagu.id %>?_method=PUT" class="mt-3">
+  <div class="mb-3">
+    <label class="form-label">Judul Lagu</label>
+    <input type="text" name="judul" class="form-control" value="<%= lagu.judul %>" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Lirik Lagu</label>
+    <textarea name="lirik" rows="8" class="form-control" required><%= lagu.lirik %></textarea>
+  </div>
+  <button class="btn btn-success">Update</button>
+  <a href="/" class="btn btn-secondary">Batal</a>
+</form>
+
+<%- include('partials/footer') %>

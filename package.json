@@ -1,0 +1,20 @@
+{
+  "name": "misa-app-postgres-view-capital",
+  "version": "1.0.0",
+  "description": "CRUD Lagu Misa (Postgres) - Auto uppercase on save - Ready for Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.1.4",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "method-override": "^3.0.0",
+    "pg": "^8.11.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
